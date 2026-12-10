@@ -1,0 +1,33 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel
+/backend/vendor/
+/backend/node_modules/
+/backend/public/build/
+/backend/public/hot/
+/backend/storage/*.key
+/backend/bootstrap/cache/*.php
+/backend/storage/framework/**
+/backend/storage/logs/**
+/backend/storage/app/private/**
+/backend/.phpunit.cache/
+/backend/.phpunit.result.cache
+!/backend/storage/framework/**/.gitignore
+!/backend/storage/logs/.gitignore
+!/backend/storage/app/private/.gitignore
+
+# Vue / Vite
+/web-admin/node_modules/
+/web-admin/dist/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

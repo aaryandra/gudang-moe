@@ -1,0 +1,49 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+
+    container_name: inventory_app
+
+    working_dir: /var/www
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend:/var/www
+
+    depends_on:
+      - postgres
+
+    networks:
+      - inventory_network
+
+  postgres:
+    image: postgres:18
+
+    container_name: inventory_postgres
+
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: inventory_db
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: Admin@2026
+      PGDATA: /var/lib/postgresql/data
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+    networks:
+      - inventory_network
+
+volumes:
+  postgres_data:
+
+networks:
+  inventory_network:

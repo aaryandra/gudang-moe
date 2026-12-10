@@ -1,0 +1,10 @@
+backend/vendor
+backend/node_modules
+.git
+.env
+
+backend/.env.*
+backend/.phpunit.cache
+backend/storage/logs/*
+web-admin/node_modules
+web-admin/dist
