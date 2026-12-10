@@ -225,7 +225,7 @@ onUnmounted(() => {
             <span
               class="transition-transform duration-300 group-hover:translate-x-1"
             >
-              â†’
+              →
             </span>
           </RouterLink>
         </div>
@@ -311,7 +311,7 @@ onUnmounted(() => {
             @click="closeMobileMenu"
           >
             Masuk Web Admin
-            <span>â†’</span>
+            <span>→</span>
           </RouterLink>
         </div>
       </div>
@@ -379,7 +379,7 @@ onUnmounted(() => {
               <span
                 class="transition-transform duration-300 group-hover:translate-x-1"
               >
-                â†’
+                →
               </span>
             </RouterLink>
 
@@ -1483,7 +1483,7 @@ onUnmounted(() => {
         <!-- Copyright -->
         <div class="flex flex-col items-center justify-between gap-3 pt-7 text-center sm:flex-row sm:text-left">
         <p class="text-xs text-indigo-200/60">
-            Â© {{ new Date().getFullYear() }} GUDANG-MOE. All rights reserved.
+            Ã‚Â© {{ new Date().getFullYear() }} GUDANG-MOE. All rights reserved.
         </p>
 
         <p class="text-xs text-indigo-200/60">
