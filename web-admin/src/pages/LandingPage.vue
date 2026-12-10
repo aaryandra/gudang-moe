@@ -384,7 +384,7 @@ onUnmounted(() => {
             </RouterLink>
 
             <a
-              href="#download"
+              href="https://github.com/aaryandra/gudang-moe/releases/download/v1.0.0/app-release.apk"
               class="group inline-flex items-center justify-center gap-3 rounded-xl border border-white/30 bg-white/10 px-7 py-4 text-sm font-bold text-white backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:bg-white/20"
             >
               <svg
