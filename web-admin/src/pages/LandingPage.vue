@@ -219,15 +219,13 @@ onUnmounted(() => {
 
           <RouterLink
             to="/login"
-            target="_blank"
-            rel="noopener noreferrer"
             class="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-indigo-950/20 transition-all duration-300 hover:-translate-y-0.5 hover:from-violet-500 hover:to-indigo-500 hover:shadow-xl"
           >
             Masuk Web Admin
             <span
               class="transition-transform duration-300 group-hover:translate-x-1"
             >
-              →
+              â†’
             </span>
           </RouterLink>
         </div>
@@ -309,13 +307,11 @@ onUnmounted(() => {
 
           <RouterLink
             to="/login"
-            target="_blank"
-            rel="noopener noreferrer"
             class="mt-2 flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-indigo-950/15 transition-all duration-300 hover:from-violet-500 hover:to-indigo-500"
             @click="closeMobileMenu"
           >
             Masuk Web Admin
-            <span>→</span>
+            <span>â†’</span>
           </RouterLink>
         </div>
       </div>
@@ -376,8 +372,6 @@ onUnmounted(() => {
           <div class="hero-item mt-10 flex flex-col gap-4 sm:flex-row">
             <RouterLink
               to="/login"
-              target="_blank"
-              rel="noopener noreferrer"
               class="group inline-flex items-center justify-center gap-3 rounded-xl bg-white px-7 py-4 text-sm font-bold text-indigo-950 shadow-xl shadow-black/10 transition duration-300 hover:-translate-y-1 hover:bg-indigo-50 hover:shadow-2xl"
             >
               Masuk Web Admin
@@ -385,7 +379,7 @@ onUnmounted(() => {
               <span
                 class="transition-transform duration-300 group-hover:translate-x-1"
               >
-                →
+                â†’
               </span>
             </RouterLink>
 
@@ -1489,7 +1483,7 @@ onUnmounted(() => {
         <!-- Copyright -->
         <div class="flex flex-col items-center justify-between gap-3 pt-7 text-center sm:flex-row sm:text-left">
         <p class="text-xs text-indigo-200/60">
-            © {{ new Date().getFullYear() }} GUDANG-MOE. All rights reserved.
+            Â© {{ new Date().getFullYear() }} GUDANG-MOE. All rights reserved.
         </p>
 
         <p class="text-xs text-indigo-200/60">
