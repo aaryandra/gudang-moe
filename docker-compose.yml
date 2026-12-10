@@ -30,7 +30,7 @@ services:
     environment:
       POSTGRES_DB: inventory_db
       POSTGRES_USER: admin
-      POSTGRES_PASSWORD: Admin@2026
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       PGDATA: /var/lib/postgresql/data
 
     ports:
@@ -47,3 +47,4 @@ volumes:
 
 networks:
   inventory_network:
+
